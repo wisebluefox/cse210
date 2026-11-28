@@ -33,7 +33,6 @@ public class Order
         {
             totalCost += 35;
         }
-
         return totalCost;
     }
 
@@ -45,7 +44,6 @@ public class Order
         {
             label += product.GetName() + " (" + product.GetProductId() + ")\n";
         }
-
         return label;
     }
 

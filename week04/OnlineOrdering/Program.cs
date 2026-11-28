@@ -13,7 +13,7 @@ class Program
         order1.AddProduct(new Product("Notebook", "NB-205", 4.25m, 3));
 
         Address address2 = new Address(
-            "45 King Street", "Toronto", "Ontario", "Canada");
+            "1234 Thornydale Rd", "Tucson", "Arizona", "USA");
         Customer customer2 = new Customer("Taylor Chen", address2);
         Order order2 = new Order(customer2);
 
